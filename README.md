@@ -5,8 +5,8 @@ This repository is a personal agent workspace. It stores operating rules, identi
 ## Quick Start
 
 1. If this is first run, read [BOOTSTRAP.md](BOOTSTRAP.md).
-2. Read [SOUL.md](SOUL.md) and [USER.md](USER.md).
-3. Review [AGENTS.md](AGENTS.md) for session behavior and safety rules.
+2. Read [AGENTS.md](AGENTS.md) for session behavior and safety rules.
+3. Read [SOUL.md](SOUL.md) and [USER.md](USER.md).
 4. Check recent memory notes in `memory/YYYY-MM-DD.md` (today and yesterday).
 5. In direct main sessions only, also read `MEMORY.md`.
 

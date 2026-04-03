@@ -16,11 +16,11 @@ Use this flow when the workspace is brand new:
 
 Start each session with this order:
 
-1. Read [SOUL.md](../SOUL.md).
-2. Read [USER.md](../USER.md).
-3. Read `memory/YYYY-MM-DD.md` for today and yesterday.
-4. If in a direct main session with the human, also read `MEMORY.md`.
-5. Follow operating and safety rules in [AGENTS.md](../AGENTS.md).
+1. Read [AGENTS.md](../AGENTS.md) for operating and safety rules.
+2. Read [SOUL.md](../SOUL.md).
+3. Read [USER.md](../USER.md).
+4. Read `memory/YYYY-MM-DD.md` for today and yesterday.
+5. If in a direct main session with the human, also read `MEMORY.md`.
 
 ## Memory Lifecycle
 
