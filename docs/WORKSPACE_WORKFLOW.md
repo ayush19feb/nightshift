@@ -2,6 +2,8 @@
 
 This guide defines the minimal operating workflow for this workspace.
 
+For memory and heartbeat artifact boundaries, see [MEMORY_HEARTBEAT_REFERENCE.md](./MEMORY_HEARTBEAT_REFERENCE.md).
+
 ## First Run (Bootstrap)
 
 Use this flow when the workspace is brand new:
@@ -24,17 +26,19 @@ Start each session with this order:
 
 ## Memory Lifecycle
 
-Use two memory layers:
+Use three memory/operational context layers:
 
 - Daily notes: `memory/YYYY-MM-DD.md`
 - Curated long-term memory: `MEMORY.md`
+- Heartbeat operational state: `memory/heartbeat-state.json`
 
 Lifecycle pattern:
 
 1. Capture decisions, outcomes, and context in daily notes as they happen.
-2. Periodically distill durable lessons into `MEMORY.md`.
-3. Keep `MEMORY.md` concise by removing stale or superseded items.
-4. Do not load `MEMORY.md` in shared contexts; main session only.
+2. For heartbeat polls, read `memory/heartbeat-state.json` before checks and update it after check state changes.
+3. Periodically distill durable lessons into `MEMORY.md`.
+4. Keep `MEMORY.md` concise by removing stale or superseded items.
+5. Do not load `MEMORY.md` in shared contexts; main session only.
 
 ## Safety Boundaries
 

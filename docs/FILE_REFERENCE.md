@@ -41,6 +41,8 @@ Used when: heartbeat prompt asks for proactive checks.
 
 ## Memory Files
 
+For detailed lifecycle and safety boundaries, see [docs/MEMORY_HEARTBEAT_REFERENCE.md](./MEMORY_HEARTBEAT_REFERENCE.md).
+
 - `memory/YYYY-MM-DD.md`
 Purpose: raw daily chronology of decisions and events.
 Ownership/edit expectations: append-only daily notes; keep factual and concise.
@@ -51,8 +53,14 @@ Purpose: curated long-term memory distilled from daily notes.
 Ownership/edit expectations: main-session-only context; trim obsolete items regularly.
 Used when: direct main sessions, not shared/group contexts.
 
+- `memory/heartbeat-state.json`
+Purpose: machine-readable heartbeat check recency state (timestamps/status flags).
+Ownership/edit expectations: assistant-maintained operational metadata; keep compact and schema-stable.
+Used when: heartbeat polls decide whether checks are due and when to avoid duplicate checks.
+
 ## Additional Docs
 
 - `README.md`: repository overview, quick start, and navigation.
 - `docs/WORKSPACE_WORKFLOW.md`: first-run and recurring workflow.
 - `docs/FILE_REFERENCE.md` (this file): concise ownership/use reference.
+- `docs/MEMORY_HEARTBEAT_REFERENCE.md`: detailed lifecycle, cadence, and safety boundaries for memory and heartbeat artifacts.
